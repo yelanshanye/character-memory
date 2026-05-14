@@ -1,0 +1,3 @@
+﻿# Personal character memories - do not commit
+memories/*/
+!memories/.gitkeep
